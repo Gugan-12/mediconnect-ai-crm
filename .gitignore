@@ -1,0 +1,25 @@
+# Python Virtual Environment
+backend/venv/
+
+# Python Cache
+backend/__pycache__/
+*.pyc
+
+# Environment Variables
+backend/.env
+
+# Node Modules
+frontend/node_modules/
+
+# Vite Build
+frontend/dist/
+
+# VS Code
+.vscode/
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
